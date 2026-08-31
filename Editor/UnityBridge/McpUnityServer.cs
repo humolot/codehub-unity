@@ -855,6 +855,24 @@ namespace McpUnity.Unity
             ReparentGameObjectTool reparentGameObjectTool = new ReparentGameObjectTool();
             _tools.Add(reparentGameObjectTool.Name, reparentGameObjectTool);
 
+            // Register WriteScriptTool
+            WriteScriptTool writeScriptTool = new WriteScriptTool();
+            _tools.Add(writeScriptTool.Name, writeScriptTool);
+
+            // Register ReadScriptTool
+            ReadScriptTool readScriptTool = new ReadScriptTool();
+            _tools.Add(readScriptTool.Name, readScriptTool);
+
+            // Register Terrain Tools
+            CreateTerrainTool createTerrainTool = new CreateTerrainTool();
+            _tools.Add(createTerrainTool.Name, createTerrainTool);
+
+            SculptTerrainTool sculptTerrainTool = new SculptTerrainTool();
+            _tools.Add(sculptTerrainTool.Name, sculptTerrainTool);
+
+            GetTerrainInfoTool getTerrainInfoTool = new GetTerrainInfoTool();
+            _tools.Add(getTerrainInfoTool.Name, getTerrainInfoTool);
+
             // Register Transform Tools
             MoveGameObjectTool moveGameObjectTool = new MoveGameObjectTool();
             _tools.Add(moveGameObjectTool.Name, moveGameObjectTool);

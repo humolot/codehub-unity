@@ -29,6 +29,8 @@ import { registerDuplicateGameObjectTool, registerDeleteGameObjectTool, register
 import { registerBatchExecuteTool } from './tools/batchExecuteTool.js';
 import { registerShowUnityDashboardTool } from './tools/showUnityDashboardTool.js';
 import { registerGetScenesHierarchyTool } from './tools/getScenesHierarchyTool.js';
+import { registerWriteScriptTool, registerReadScriptTool } from './tools/scriptTools.js';
+import { registerCreateTerrainTool, registerSculptTerrainTool, registerGetTerrainInfoTool } from './tools/terrainTools.js';
 import { registerGetMenuItemsResource } from './resources/getMenuItemResource.js';
 import { registerGetConsoleLogsResource } from './resources/getConsoleLogsResource.js';
 import { registerGetHierarchyResource } from './resources/getScenesHierarchyResource.js';
@@ -49,8 +51,8 @@ const resourceLogger = new Logger('Resources', LogLevel.INFO);
 // Initialize the MCP server
 const server = new McpServer (
   {
-    name: "MCP Unity Server",
-    version: "1.4.0"
+    name: "CodeHub MCP Unity Server",
+    version: "1.3.0"
   },
   {
     capabilities: {
@@ -91,6 +93,11 @@ registerTransformTools(server, mcpUnity, toolLogger);
 registerDuplicateGameObjectTool(server, mcpUnity, toolLogger);
 registerDeleteGameObjectTool(server, mcpUnity, toolLogger);
 registerReparentGameObjectTool(server, mcpUnity, toolLogger);
+registerWriteScriptTool(server, mcpUnity, toolLogger);
+registerReadScriptTool(server, mcpUnity, toolLogger);
+registerCreateTerrainTool(server, mcpUnity, toolLogger);
+registerSculptTerrainTool(server, mcpUnity, toolLogger);
+registerGetTerrainInfoTool(server, mcpUnity, toolLogger);
 
 // Register Material Tools
 registerCreateMaterialTool(server, mcpUnity, toolLogger);
