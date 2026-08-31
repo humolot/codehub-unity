@@ -6,13 +6,21 @@ Maintained by [GBX Studios](https://gbxstudios.com) for use with [CodeHub](https
 
 ## Install
 
-This package is referenced locally in `Packages/manifest.json`:
+**Via Unity Package Manager:** Window → Package Manager → **+** → *Add package from git URL* →
+
+```
+https://github.com/humolot/codehub-unity.git
+```
+
+**Or add it directly to `Packages/manifest.json`:**
 
 ```json
-"com.gbxstudios.codehub-mcp-unity": "file:D:/gbx-studios/mcp-unity"
+"com.gbxstudios.codehub-mcp-unity": "https://github.com/humolot/codehub-unity.git"
 ```
 
 Unity resolves it automatically on the next domain reload — no manual npm install needed for the Editor side.
+
+Since this is a git-based UPM package, Unity won't pick up new commits automatically. After pushing an update, click **Reset** on the package in Package Manager (or remove and re-add it) to pull the latest version.
 
 ## Use
 
