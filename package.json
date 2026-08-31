@@ -1,0 +1,19 @@
+{
+  "name": "com.gbxstudios.codehub-mcp-unity",
+  "displayName": "CodeHub MCP Unity Server",
+  "author": {
+    "name": "GBX Studios",
+    "url": "https://gbxstudios.com"
+  },
+  "version": "1.2.0",
+  "unity": "2022.3",
+  "license": "MIT",
+  "description": "CodeHub MCP Unity Server — provides a MCP server for executing Unity operations and requesting Editor information from CodeHub and other AI MCP-enabled hosts. Fork of mcp-unity by CoderGamester (https://github.com/CoderGamester/mcp-unity), MIT licensed.",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.editorcoroutines": "1.0.0",
+    "com.unity.test-framework": "1.3.3"
+  },
+  "type": "library",
+  "hideInEditor": false
+}
