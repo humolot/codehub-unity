@@ -2,7 +2,7 @@
 
 MCP server that lets an AI assistant control the Unity Editor — create GameObjects, edit components, run tests, manage packages, execute menu items, and more.
 
-Maintained by [GBX Studios](https://gbxstudios.com) for use with [CodeHub](https://gbxstudios.com). Based on [mcp-unity](https://github.com/CoderGamester/mcp-unity) by CoderGamester (MIT licensed — see [LICENSE.md](LICENSE.md)).
+Maintained by [GBX Studios](https://gbxstudios.com) for use with [CodeHub](https://gbxstudios.com).
 
 ## Install
 
